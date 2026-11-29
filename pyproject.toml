@@ -9,7 +9,7 @@ description = "plot geologic stratigraphic columns with python"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "giocaizzi", email = "giocaizzi@gmail.com" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 dependencies = [
     "geopandas",
     "matplotlib",
